@@ -16,7 +16,7 @@ This is [Back to Xiangxing98 Github Profile](https://github.com/xiangxing98 "xia
 - [Git_CheatSheet](GitLearning/Git_CheatSheet.md)
 - [Configuring a Remote for a Forked Repository and Synchronization](GitLearning/Configuring_a_Remote_for_a_Forked_Repository_And_Synchronization.md)
 - [Update Forked Project in Github](GitLearning/Update_Forked_Project_in_Github.md)
-- [Markdownlint Rules](Markdownlint_Rules.md)
+- [Markdownlint Rules](Collections/Markdownlint_Rules.md)
 - [个人简历](resume/Xianghu_Hou_Resume_20260816.html)
 
 ## 核心功能
@@ -40,22 +40,23 @@ This is [Back to Xiangxing98 Github Profile](https://github.com/xiangxing98 "xia
 
 | 目录 | 职责 | 主要构成 |
 | --- | --- | --- |
-| `GitLearning/` | Git 使用笔记、速查表与 Pro Git 中文资料 | 20 个 `.md`、10 个 `.html`、7 个 `.pdf`、162 个 `.png`，含 `progit/`、`xirong_my_git/` 及 `.bashrc`、`.gitconfig` 等配置样本 |
-| `R_Learning/` | R 语言与数据科学学习笔记 | 34 个 `.rmd`、34 个 `.nb.html`、10 个 `.md`、示例数据与图片 |
+| `GitLearning/` | Git 使用笔记、速查表与 Pro Git 中文资料 | 20 个 `.md`、10 个 `.html`、7 个 `.pdf`、162 个 `.png`，含 `progit/`、`xirong_my_git/` 及 `startUp`、`.bashrc`、`.gitconfig` 等配置样本 |
+| `R_Learning/` | R 语言与数据科学学习笔记 | 34 个 `.rmd`、34 个 `.nb.html`、12 个 `.md`，含 DataCamp 入门教程、`Working_As_Data_Scientists.md`、`select element in matrix.md` 及示例数据与图片 |
 | `R_For_Data_Science/` | R for Data Science 配套笔记与练习数据 | 7 个 `.rmd`、8 个 `.html`、`Import Data/` 与 `tidyverse/` 数据集 |
 | `Python_Learning/` | Python 基础课程与练习脚本 | 101 个 `.py`、7 个 `.md`、图片与示例数据，含 `images/`、`www/` |
 | `HighPerformance/` | R 性能对比与 JSON 处理示例 | 3 个 `.r`、3 个 `.json` |
-| `Collections/` | 软件检索与 Markdown 模板文档 | 2 个 `.md` |
+| `Collections/` | 软件检索、Markdown 规范与早期归档页面 | 5 个 `.md`/`.html`，含 `Markdownlint_Rules.md`、`www_tech_tutorial.html`、`DailyDiary20160216.html` |
 | `Kindle/` | Kindle 与 Calibre 使用笔记 | 2 个 `.md` |
-| `resume/` | 简历与专题页面 | `Xianghu_Hou_Resume_20260816.html`、`resume.md`、`resume.nb.html`、`letter-2026.html` |
+| `Letters/` | 个人专题页面 | `letter-2026.html`（2026 年末互动来信 H5） |
+| `resume/` | 简历文档与页面 | `Xianghu_Hou_Resume_20260816.html`、`resume.md`、`resume.nb.html` |
 | `images/` | 站点与笔记共用图片 | 21 个 `.png`/`.jpg`，含主页头像 `Avatar.png` |
-| `stylesheets/`、`javascripts/` | 早期静态页面主题资源 | `styles.css`、`pygment_trac.css`、`scale.fix.js`，现仅由 `DailyDiary20160216.html` 等早期页面引用 |
+| `stylesheets/`、`javascripts/` | 早期静态页面主题资源 | `styles.css`、`pygment_trac.css`、`scale.fix.js`，现仅由 `Collections/DailyDiary20160216.html` 引用 |
 
 ## 关键入口与配置项
 
-- **站点主页**：`index.html`，对应 `https://xiangxing98.github.io`；其中「简历」指向 `resume/Xianghu_Hou_Resume_20260816.html`。学习笔记索引中有 4 处早期链接（`GitLearning/001-Git_Note_Advanced`、`R_Learning/data.table-Basics_Tutorial`、`R_Learning/ggplot2_plot_examples.nb.html`、`R_Learning/R_basics_about_r_data-structure.nb.html`）与当前文件名不一致。
-- **独立 H5 页面**：`letter-2026.html` 与 `resume/letter-2026.html` 为内容相同的 2026 年末互动来信页面，主页未设置入口。
-- **根目录静态文档**：`DailyDiary20160216.html`、`free-introduction-to-r.html`、`www_tech_tutorial.html`、`Working_As_Data_Scientists.md`、`Markdownlint_Rules.md`、`select element in matrix.md`。
+- **站点主页**：`index.html`，对应 `https://xiangxing98.github.io`；其中「简历」指向 `resume/Xianghu_Hou_Resume_20260816.html`。学习笔记索引中 `GitLearning/001-Git_Note_Advanced` 与当前文件名不一致，其余链接已按实际文件校准。
+- **独立 H5 页面**：`Letters/letter-2026.html` 为 2026 年末互动来信页面，主页未设置入口。
+- **根目录文件**：仅保留站点入口 `index.html`、文档 `README.md` 及项目配置（`params.json`、`xiangxing98.github.io.Rproj`、`.gitignore`），其余资料已归入对应主题目录。
 - **`params.json`**：GitHub Pages 自动页面生成器遗留元数据（含 `name`、`tagline`、`body` 等字段），当前站点未读取；文件内注明用于页面重新生成，不可删除。
 - **`xiangxing98.github.io.Rproj`**：RStudio 项目配置，UTF-8 编码、2 空格缩进、Sweave / pdfLaTeX。
 - **`.gitignore`**：忽略 R / Python 临时产物、IDE 与系统文件；`.RData`、`.Rhistory`、`.Rproj.user/`、`.history/`、`.vscode/` 为本地工作痕迹，不参与站点展示。
