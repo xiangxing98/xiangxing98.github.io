@@ -14,7 +14,7 @@
 > 参考 [常用 Git 命令清单--阮一峰](http://www.ruanyifeng.com/blog/2015/12/git-cheat-sheet.html "常用 Git 命令清单--阮一峰")
 > 参考[Git教程](http://www.runoob.com/git/git-tutorial.html)
 
-![Git Command Flow](images/Git Command Flow.png "Git Command Flow")
+![Git Command Flow](<../images/Git Command Flow.png> "Git Command Flow")
 
 ## 几个专用名词：
 

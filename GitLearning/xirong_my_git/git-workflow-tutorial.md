@@ -251,7 +251,7 @@ git commit # 提交文件
 
 ![](images/git-workflow-svn-3.png)
 
-一旦小明完成了他的功能开发，会发布他的本地提交到中央仓库中，这样其它团队成员可以看到他的修改。他可以用下面的[`git push`命令](https://www.atlassian.com/git/tutorial/remote-repositories#!push)：
+一旦小明完成了他的功能开发，会发布他的本地提交到中央仓库中，这样其它团队成员可以看到他的修改。他可以用下面的[`git push`命令](https://www.atlassian.com/git/tutorials/syncing/git-push)：
 
 ```bash
 git push origin master
@@ -286,7 +286,7 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.
 
 ![](images/git-workflow-svn-5.png)
 
-小红用[`git pull`](https://www.atlassian.com/git/tutorial/remote-repositories#!pull)合并上游的修改到自己的仓库中。
+小红用[`git pull`](https://www.atlassian.com/git/tutorials/syncing/git-pull)合并上游的修改到自己的仓库中。
 这条命令类似`svn update`——拉取所有上游提交命令到小红的本地仓库，并尝试和她的本地修改合并：
 
 ```bash
@@ -327,7 +327,7 @@ CONFLICT (content): Merge conflict in <some-file>
 # both modified: <some-file>
 ```
 
-接着小红编辑这些文件。修改完成后，用老套路暂存这些文件，并让[`git rebase`](https://www.atlassian.com/git/tutorial/rewriting-git-history#!rebase)完成剩下的事：
+接着小红编辑这些文件。修改完成后，用老套路暂存这些文件，并让[`git rebase`](https://www.atlassian.com/git/tutorials/rewriting-history/git-rebase)完成剩下的事：
 
 ```bash
 git add <some-file> 
@@ -336,7 +336,7 @@ git rebase --continue
 
 要做的就这些了。`Git`会继续一个一个地合并后面的提交，如其它的提交有冲突就重复这个过程。
 
-如果你碰到了冲突，但发现搞不定，不要惊慌。只要执行下面这条命令，就可以回到你执行[`git pull --rebase`](https://www.atlassian.com/git/tutorial/remote-repositories#!pull)命令前的样子：
+如果你碰到了冲突，但发现搞不定，不要惊慌。只要执行下面这条命令，就可以回到你执行[`git pull --rebase`](https://www.atlassian.com/git/tutorials/syncing/git-pull)命令前的样子：
 
 ```bash
 git rebase --abort
@@ -535,7 +535,7 @@ git push
 
 ### 2.3.3 功能分支
 
-每个新功能位于一个自己的分支，这样可以[`push`到中央仓库以备份和协作](https://www.atlassian.com/git/tutorial/remote-repositories#!push)。
+每个新功能位于一个自己的分支，这样可以[`push`到中央仓库以备份和协作](https://www.atlassian.com/git/tutorials/syncing/git-push)。
 但功能分支不是从`master`分支上拉出新分支，而是使用`develop`分支作为父分支。当新功能完成时，[合并回`develop`分支](https://www.atlassian.com/git/tutorial/git-branches#!merge)。
 新功能提交应该从不直接与`master`分支交互。
 
@@ -736,7 +736,7 @@ git branch -d issue-#001
 
 为了集成功能到正式代码库，维护者`pull`贡献者的变更到自己的本地仓库中，检查变更以确保不会让项目出错，
 [合并变更到自己本地的`master`分支](https://www.atlassian.com/git/tutorial/git-branches#!merge)，
-然后[`push`](https://www.atlassian.com/git/tutorial/remote-repositories#!push)`master`分支到服务器的正式仓库中。
+然后[`push`](https://www.atlassian.com/git/tutorials/syncing/git-push)`master`分支到服务器的正式仓库中。
 到此，贡献的提交成为了项目的一部分，其它的开发者应该执行`pull`操作与正式仓库同步自己本地仓库。
 
 ### 2.4.2 正式仓库
@@ -825,7 +825,7 @@ git checkout -b some-feature
 git commit -a -m "Add first draft of some feature"
 ```
 
-所有的修改都是私有的直到`push`到自己公开仓库中。如果正式项目已经往前走了，可以用[`git pull`命令](https://www.atlassian.com/git/tutorial/remote-repositories#!pull)获得新的提交：
+所有的修改都是私有的直到`push`到自己公开仓库中。如果正式项目已经往前走了，可以用[`git pull`命令](https://www.atlassian.com/git/tutorials/syncing/git-pull)获得新的提交：
 
 ```bash
 git pull upstream master
@@ -861,7 +861,7 @@ git push origin feature-branch
 1. `pull`代码到他自己的本地仓库，再手动合并
 
 第一种做法更简单，维护者可以在`GUI`中查看变更的差异，做评注和执行合并。
-但如果出现了合并冲突，需要第二种做法来解决。这种情况下，维护者需要从开发者的服务端仓库中[`fetch`](https://www.atlassian.com/git/tutorial/remote-repositories#!fetch)功能分支，
+但如果出现了合并冲突，需要第二种做法来解决。这种情况下，维护者需要从开发者的服务端仓库中[`fetch`](https://www.atlassian.com/git/tutorials/syncing/git-fetch)功能分支，
 合并到他本地的`master`分支，解决冲突：
 
 ```bash

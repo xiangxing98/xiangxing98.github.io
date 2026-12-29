@@ -157,7 +157,7 @@ dplyr::summarise(group_by(mtcars, cyl), n=n())
 
 ## 2. Style 样式
 
-You will be reading your code again in the future so be nice to yourself (and anyone else who will have to read it) and have a consistent coding style. A lot of people use [Google’s R style: https://google.github.io/styleguide/Rguide.xml](https://google.github.io/styleguide/Rguide.xml) or [Hadley Wickham’s style: http://adv-r.had.co.nz/Style.html](http://adv-r.had.co.nz/Style.html).
+You will be reading your code again in the future so be nice to yourself (and anyone else who will have to read it) and have a consistent coding style. A lot of people use [Google’s R style: https://google.github.io/styleguide/Rguide.html](https://google.github.io/styleguide/Rguide.html) or [Hadley Wickham’s style: http://adv-r.had.co.nz/Style.html](http://adv-r.had.co.nz/Style.html).
 
 你以后还是需要重新阅读你自己的代码，因此，代码需要保持一个连贯的样式，便于自己和其他阅读的人能够理解。很多人使用 谷歌的 R 编程规范 或是 Hadley Wickham 的 R 语言编程样式。
 

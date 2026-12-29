@@ -223,7 +223,7 @@ print str + "TEST"  # 输出连接的字符串
 
 Python 列表截取可以接收第三个参数，参数作用是截取的步长，以下实例在索引 1 到索引 4 的位置并设置为步长为 2（间隔一个位置）来截取字符串：
 
-![python_list_slice_2](F:\Github\xiangxing98.github.io\Python_Learning\python_list_slice_2.png)
+![python_list_slice_2](images/python_list_slice_2.png)
 
 ## Python列表
 
@@ -235,7 +235,7 @@ List（列表） 是 Python 中使用最频繁的数据类型。
 
 列表中值的切割也可以用到变量 **[头下标:尾下标]** ，就可以截取相应的列表，从左到右索引默认 0 开始，从右到左索引默认 -1 开始，下标可以为空表示取到头或尾。
 
-![img](F:\Github\xiangxing98.github.io\Python_Learning\list_slicing1.png)
+![img](images/list_slicing1.png)
 
 加号 **+** 是列表连接运算符，星号 ***** 是重复操作。如下实例：
 
