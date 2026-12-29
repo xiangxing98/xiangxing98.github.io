@@ -2,7 +2,9 @@
 
 ## 简介
 
-侯祥胡的Github 个人空间，分享一些计算机与程序设计方面的学习感悟。
+侯祥胡（Stone_Hou）的 GitHub Pages 个人站点与技术学习资料仓库。站点以个人职业展示为主，呈现半导体薄膜工艺领域的工作背景、职业历程、教育经历与推荐资源，并作为 Git、R 语言、数据科学及 Python 等学习笔记的静态归档与索引入口。
+
+站点由纯静态 HTML 构成，无前端框架、构建流程或服务端逻辑；`index.html` 为主页入口，样式全部内联，未引用外部脚本或样式资源。
 
 Hello github，This is [侯祥胡的Git Pages](https://xiangxing98.github.io "侯祥胡的Git Pages") link.
 
@@ -10,100 +12,53 @@ This is [Back to Xiangxing98 Github Profile](https://github.com/xiangxing98 "xia
 
 ### 有用的文章、链接
 
-#### [Configuring-a-remote-for-a-fork_Syncing-a-fork.html](Configuring-a-remote-for-a-fork_Syncing-a-fork.html)
+- [侯祥胡 linkedin Information](https://www.linkedin.com/in/祥胡-侯-9703b4123)
+- [Git_CheatSheet](GitLearning/Git_CheatSheet.md)
+- [Configuring a Remote for a Forked Repository and Synchronization](GitLearning/Configuring_a_Remote_for_a_Forked_Repository_And_Synchronization.md)
+- [Update Forked Project in Github](GitLearning/Update_Forked_Project_in_Github.md)
+- [Markdownlint Rules](Markdownlint_Rules.md)
+- [个人简历](resume/Xianghu_Hou_Resume_20260816.html)
 
-#### [https://github.com/xiangxing98/](https://github.com/xiangxing98/)
+## 核心功能
 
-#### [侯祥胡 linkedin Information](https://www.linkedin.com/in/祥胡-侯-9703b4123)
+- **个人主页**：展示职业身份、技术方向、教育经历与联系方式（GitHub、LinkedIn、Email、简历）。
+- **职业历程**：以时间线呈现 2011 年至今的工作与公开分享记录。
+- **学习笔记索引**：按 Git 版本管理、R 语言与数据科学、其他技术笔记三类组织主页链接。
+- **推荐资源**：汇总 R 语言、数据科学、数据可视化与 Git 等外部资源入口。
+- **静态资料归档**：按主题目录保存 Markdown / R Markdown 笔记、渲染后的 HTML、示例代码与数据集。
+- **独立页面**：提供简历页与 2026 年末互动来信 H5 页面。
 
-#### [Git_CheatSheet](https://xiangxing98.github.io/Git_CheatSheet)
+## 架构与模块划分
 
-## Data Camp - data science
+仓库采用无构建的静态目录结构，可分为三层：
 
-This is [Data camp](http://www.datacamp.com "Data camp") inline link.
+- **站点入口层**：`index.html` 单文件主页，内联 CSS，由 Hero、吸顶导航、关于我、职业历程、学习笔记、推荐资源与页脚组成。
+- **内容归档层**：按技术主题划分的目录（Git、R、Python、性能与数据处理、Collections、Kindle），混排源文件（`.md`、`.rmd`、`.py`、`.r`）、渲染产物（`.nb.html`、`.html`）及配套数据与图片。
+- **展示与配置层**：`resume/` 与根目录独立 HTML 页面；`images/` 公共图片；`stylesheets/`、`javascripts/` 早期静态页面主题资源；`params.json`、`.gitignore`、`xiangxing98.github.io.Rproj` 及本地工作痕迹文件。
 
-- Improve your skills - and your career
-- No matter what industry you’re in, learning how to analyze and understand your data is critical.
-- That’s why DataCamp provides you with the tools to learn the data science skills you need to start your own data projects.
+## 主要目录职责
 
-## R Tutorials
+| 目录 | 职责 | 主要构成 |
+| --- | --- | --- |
+| `GitLearning/` | Git 使用笔记、速查表与 Pro Git 中文资料 | 20 个 `.md`、10 个 `.html`、7 个 `.pdf`、162 个 `.png`，含 `progit/`、`xirong_my_git/` 及 `.bashrc`、`.gitconfig` 等配置样本 |
+| `R_Learning/` | R 语言与数据科学学习笔记 | 34 个 `.rmd`、34 个 `.nb.html`、10 个 `.md`、示例数据与图片 |
+| `R_For_Data_Science/` | R for Data Science 配套笔记与练习数据 | 7 个 `.rmd`、8 个 `.html`、`Import Data/` 与 `tidyverse/` 数据集 |
+| `Python_Learning/` | Python 基础课程与练习脚本 | 101 个 `.py`、7 个 `.md`、图片与示例数据，含 `images/`、`www/` |
+| `HighPerformance/` | R 性能对比与 JSON 处理示例 | 3 个 `.r`、3 个 `.json` |
+| `Collections/` | 软件检索与 Markdown 模板文档 | 2 个 `.md` |
+| `Kindle/` | Kindle 与 Calibre 使用笔记 | 2 个 `.md` |
+| `resume/` | 简历与专题页面 | `Xianghu_Hou_Resume_20260816.html`、`resume.md`、`resume.nb.html`、`letter-2026.html` |
+| `images/` | 站点与笔记共用图片 | 21 个 `.png`/`.jpg`，含主页头像 `Avatar.png` |
+| `stylesheets/`、`javascripts/` | 早期静态页面主题资源 | `styles.css`、`pygment_trac.css`、`scale.fix.js`，现仅由 `DailyDiary20160216.html` 等早期页面引用 |
 
-[R Tutorials](https://www.tutorialspoint.com/r/index.htm "R Tutorials")
+## 关键入口与配置项
 
-## git CODE
+- **站点主页**：`index.html`，对应 `https://xiangxing98.github.io`；其中「简历」指向 `resume/Xianghu_Hou_Resume_20260816.html`。学习笔记索引中有 4 处早期链接（`GitLearning/001-Git_Note_Advanced`、`R_Learning/data.table-Basics_Tutorial`、`R_Learning/ggplot2_plot_examples.nb.html`、`R_Learning/R_basics_about_r_data-structure.nb.html`）与当前文件名不一致。
+- **独立 H5 页面**：`letter-2026.html` 与 `resume/letter-2026.html` 为内容相同的 2026 年末互动来信页面，主页未设置入口。
+- **根目录静态文档**：`DailyDiary20160216.html`、`free-introduction-to-r.html`、`www_tech_tutorial.html`、`Working_As_Data_Scientists.md`、`Markdownlint_Rules.md`、`select element in matrix.md`。
+- **`params.json`**：GitHub Pages 自动页面生成器遗留元数据（含 `name`、`tagline`、`body` 等字段），当前站点未读取；文件内注明用于页面重新生成，不可删除。
+- **`xiangxing98.github.io.Rproj`**：RStudio 项目配置，UTF-8 编码、2 空格缩进、Sweave / pdfLaTeX。
+- **`.gitignore`**：忽略 R / Python 临时产物、IDE 与系统文件；`.RData`、`.Rhistory`、`.Rproj.user/`、`.history/`、`.vscode/` 为本地工作痕迹，不参与站点展示。
+- **构建与部署**：无 `package.json`、构建脚本或 CI 配置；由 GitHub Pages 直接托管静态文件。
 
-``` GIT
-echo "# learn-centos" >> README.md
-git init
-git add README.md
-git commit -m "first commit"
-git remote add origin https://github.com/xiangxing98/learn-centos.git
-git push -u origin master
-
-#SSH
-echo "# learn-centos" >> README.md
-git init
-git add README.md
-git commit -m "first commit"
-git remote add origin git@github.com:xiangxing98/learn-centos.git
-git push -u origin master
-
-git clone git@github.com:xiangxing98/learn-centos.git learn-centos
-git add .
-git commit -m "comment here about what you
-```
-
-## Update_Forked_Project_in_Github
-
-> [参考](https://www.zhihu.com/question/20393785/answer/30725725 "zhihu answer")
-
-## 1.配置上游项目地址, 建立主repo的远程源
-
-Configure remotes,When a repo is cloned, it has a default remote called origin that points to your fork on GitHub, not the original repo it was forked from.
-
-To keep track of the original repo, you need to add another remote named upstream:
-
-```{bash}
-cd Spoon-Knife
-# Changes the active directory in the prompt to the newly cloned "Spoon-Knife" directory
-
-git remote -v
-# 首先要先确定一下是否建立了主repo的远程源
-
-git remote add upstream https://github.com/octocat/Spoon-Knife.git
-# Assigns the original repo to a remote called "upstream"
-# 如果里面只能看到你自己的两个源(fetch 和 push)，那就需要添加主repo的源,git remote add upstream URL
-
-git remote -v
-# 再次确定一下是否建立了主repo的远程源，现在你就能看到upstream了,like：
-# origin  git@github.com:cobish/fork-demo.git (fetch)
-# origin  git@github.com:cobish/fork-demo.git (push)
-# upstream    https://github.com/wabish/fork-demo.git (fetch)
-# upstream    https://github.com/wabish/fork-demo.git (push)
-```
-
-## 2. 获取上游项目更新
-
-Pull in (Fetch then merge) upstream changes. If the original repo you forked your project from gets updated, you can add those updates to your fork by running the following code:
-
-```{bash}
-git fetch upstream
-# Fetches any new changes from the original repo. Pulls in changes not present in your local repository, without modifying your files. 使用 fetch 命令更新，fetch 后会被存储在一个本地分支 upstream/master 上。
-```
-
-## 3.与主repo合并
-
-```{bash}
-git merge upstream/master
-# Merges any changes fetched into your working files,合并到本地分支。切换到 master 分支，合并 upstream/master 分支。
-```
-
-## 4. 提交推送
-
-```{bash}
-git push origin master
-```
-
-Updated @ 2019-07-06
-
-Updated @ 2021-09-26
+Updated @ 2026-12-29
