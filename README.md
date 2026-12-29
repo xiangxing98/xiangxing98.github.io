@@ -24,6 +24,7 @@ This is [Back to Xiangxing98 Github Profile](https://github.com/xiangxing98 "xia
 - **个人主页**：展示职业身份、技术方向、教育经历与联系方式（GitHub、LinkedIn、Email、简历）。
 - **职业历程**：以时间线呈现 2011 年至今的工作与公开分享记录。
 - **学习笔记索引**：按 Git 版本管理、R 语言与数据科学、其他技术笔记三类组织主页链接。
+- **目录资料导航**：按技术与工程、数据与统计、个人文档与专题、收集与归档四类集中展示 9 个资料目录入口，提供目录列表跳转与代表资料直达链接。
 - **推荐资源**：汇总 R 语言、数据科学、数据可视化与 Git 等外部资源入口。
 - **静态资料归档**：按主题目录保存 Markdown / R Markdown 笔记、渲染后的 HTML、示例代码与数据集。
 - **独立页面**：提供简历页与 2026 年末互动来信 H5 页面。
@@ -32,7 +33,7 @@ This is [Back to Xiangxing98 Github Profile](https://github.com/xiangxing98 "xia
 
 仓库采用无构建的静态目录结构，可分为三层：
 
-- **站点入口层**：`index.html` 单文件主页，内联 CSS，由 Hero、吸顶导航、关于我、职业历程、学习笔记、推荐资源与页脚组成。
+- **站点入口层**：`index.html` 单文件主页，内联 CSS，由 Hero、吸顶导航、关于我、职业历程、学习笔记、目录资料导航、推荐资源与页脚组成；各资料目录另设 `index.html` 静态索引页，列出该目录可直接访问的资料条目。
 - **内容归档层**：按技术主题划分的目录（Git、R、Python、性能与数据处理、Collections、Kindle），混排源文件（`.md`、`.rmd`、`.py`、`.r`）、渲染产物（`.nb.html`、`.html`）及配套数据与图片。
 - **展示与配置层**：`resume/` 与根目录独立 HTML 页面；`images/` 公共图片；`stylesheets/`、`javascripts/` 早期静态页面主题资源；`params.json`、`.gitignore`、`xiangxing98.github.io.Rproj` 及本地工作痕迹文件。
 

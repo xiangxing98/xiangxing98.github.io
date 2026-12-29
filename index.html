@@ -135,6 +135,23 @@
     .notes-list a:hover { text-decoration: none; color: #1d4ed8; }
     .note-date { font-size: .75rem; color: #94a3b8; margin-right: 6px; }
 
+    /* ===== Directory Navigation ===== */
+    .dir-group { margin-bottom: 30px; }
+    .dir-group h3 { font-size: 1.02rem; color: #0f172a; margin-bottom: 12px; font-weight: 600; }
+    .dir-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 12px; }
+    .dir-card { background: #fff; border: 1px solid #e2e8f0; border-radius: 8px; overflow: hidden; transition: all .2s; }
+    .dir-card:hover { border-color: #93c5fd; box-shadow: 0 4px 14px rgba(37,99,235,.08); }
+    .dir-main { display: block; padding: 16px 18px 12px; color: inherit; }
+    .dir-main:hover { text-decoration: none; }
+    .dir-head { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; }
+    .dir-name { font-family: ui-monospace, Consolas, monospace; font-size: 1rem; font-weight: 700; color: #1e40af; }
+    .dir-count { font-size: .75rem; color: #64748b; background: #f1f5f9; padding: 2px 8px; border-radius: 10px; white-space: nowrap; }
+    .dir-desc { font-size: .85rem; color: #475569; margin-top: 8px; line-height: 1.6; }
+    .dir-foot { font-size: .78rem; color: #2563eb; margin-top: 10px; font-weight: 600; }
+    .dir-quick { border-top: 1px solid #f1f5f9; background: #f8fafc; padding: 8px 18px; font-size: .76rem; color: #64748b; display: flex; gap: 6px; flex-wrap: wrap; align-items: center; }
+    .dir-quick a { color: #1e40af; font-weight: 500; word-break: break-all; }
+    .dir-quick a:hover { color: #1d4ed8; }
+
     /* ===== Resources ===== */
     .resources-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 12px; }
     .resource-item {
@@ -185,7 +202,7 @@
       .avatar { width: 96px; height: 96px; }
       .hero-links { justify-content: center; }
       section { padding: 32px 0; }
-      .notes-list { grid-template-columns: 1fr; }
+      .notes-list, .dir-grid { grid-template-columns: 1fr; }
     }
   </style>
 </head>
@@ -216,6 +233,7 @@
         <li><a href="#about">关于我</a></li>
         <li><a href="#updates">职业历程</a></li>
         <li><a href="#notes">学习笔记</a></li>
+        <li><a href="#directories">目录资料</a></li>
         <li><a href="#resources">推荐资源</a></li>
       </ul>
     </div>
@@ -399,6 +417,110 @@
           <li><a href="Collections/www_tech_tutorial.html"><span class="note-date">2017-05</span>Web 技术教程</a></li>
           <li><a href="R_Learning/select%20element%20in%20matrix.md"><span class="note-date">2017</span>矩阵元素选择</a></li>
         </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Directory Navigation ===== -->
+  <section id="directories">
+    <div class="container">
+      <h2 class="section-title">目录资料导航</h2>
+      <p style="color:#475569;font-size:.9rem;margin:-10px 0 28px;">按分类集中展示各资料目录入口，点击目录进入资料列表，或通过直达链接打开具体文档。</p>
+
+      <div class="dir-group">
+        <h3>技术与工程</h3>
+        <div class="dir-grid">
+          <div class="dir-card">
+            <a class="dir-main" href="GitLearning/">
+              <div class="dir-head"><span class="dir-name">GitLearning/</span><span class="dir-count">43 项</span></div>
+              <div class="dir-desc">Git 使用笔记、速查表与 Pro Git 中文资料</div>
+              <div class="dir-foot">进入目录资料 →</div>
+            </a>
+            <div class="dir-quick"><span>直达：</span><a href="GitLearning/Git_CheatSheet.md">Git_CheatSheet</a><span>·</span><a href="GitLearning/Configuring_a_Remote_for_a_Forked_Repository_And_Synchronization.md">Fork 远程配置与同步</a></div>
+          </div>
+          <div class="dir-card">
+            <a class="dir-main" href="Python_Learning/">
+              <div class="dir-head"><span class="dir-name">Python_Learning/</span><span class="dir-count">117 项</span></div>
+              <div class="dir-desc">Python 基础课程与练习脚本</div>
+              <div class="dir-foot">进入目录资料 →</div>
+            </a>
+            <div class="dir-quick"><span>直达：</span><a href="Python_Learning/lesson1_Python3_Basic_Syntax.py">Python3 基础语法</a><span>·</span><a href="Python_Learning/Jieba_Word_Segmentation_Tutorial.py">Jieba 分词</a></div>
+          </div>
+          <div class="dir-card">
+            <a class="dir-main" href="HighPerformance/">
+              <div class="dir-head"><span class="dir-name">HighPerformance/</span><span class="dir-count">6 项</span></div>
+              <div class="dir-desc">R 性能对比与 JSON 处理示例</div>
+              <div class="dir-foot">进入目录资料 →</div>
+            </a>
+            <div class="dir-quick"><span>直达：</span><a href="HighPerformance/Hash_VS_List_Performance.r">Hash vs List</a><span>·</span><a href="HighPerformance/Use_JSON.r">Use_JSON</a></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="dir-group">
+        <h3>数据与统计</h3>
+        <div class="dir-grid">
+          <div class="dir-card">
+            <a class="dir-main" href="R_Learning/">
+              <div class="dir-head"><span class="dir-name">R_Learning/</span><span class="dir-count">102 项</span></div>
+              <div class="dir-desc">R 语言与数据科学学习笔记</div>
+              <div class="dir-foot">进入目录资料 →</div>
+            </a>
+            <div class="dir-quick"><span>直达：</span><a href="R_Learning/R_001-Learning_Methods.nb.html">R 学习方法</a><span>·</span><a href="R_Learning/R_ggplot2_plot_examples.nb.html">ggplot2 绘图实例</a></div>
+          </div>
+          <div class="dir-card">
+            <a class="dir-main" href="R_For_Data_Science/">
+              <div class="dir-head"><span class="dir-name">R_For_Data_Science/</span><span class="dir-count">55 项</span></div>
+              <div class="dir-desc">R for Data Science 配套笔记与练习数据</div>
+              <div class="dir-foot">进入目录资料 →</div>
+            </a>
+            <div class="dir-quick"><span>直达：</span><a href="R_For_Data_Science/11-data-import.nb.html">数据导入</a><span>·</span><a href="R_For_Data_Science/12-tidy-data.nb.html">整洁数据</a></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="dir-group">
+        <h3>个人文档与专题</h3>
+        <div class="dir-grid">
+          <div class="dir-card">
+            <a class="dir-main" href="resume/">
+              <div class="dir-head"><span class="dir-name">resume/</span><span class="dir-count">3 项</span></div>
+              <div class="dir-desc">简历文档与页面</div>
+              <div class="dir-foot">进入目录资料 →</div>
+            </a>
+            <div class="dir-quick"><span>直达：</span><a href="resume/Xianghu_Hou_Resume_20260816.html">个人简历</a><span>·</span><a href="resume/resume.md">简历草稿</a></div>
+          </div>
+          <div class="dir-card">
+            <a class="dir-main" href="Letters/">
+              <div class="dir-head"><span class="dir-name">Letters/</span><span class="dir-count">1 项</span></div>
+              <div class="dir-desc">个人专题页面</div>
+              <div class="dir-foot">进入目录资料 →</div>
+            </a>
+            <div class="dir-quick"><span>直达：</span><a href="Letters/letter-2026.html">2026 年末来信</a></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="dir-group">
+        <h3>收集与归档</h3>
+        <div class="dir-grid">
+          <div class="dir-card">
+            <a class="dir-main" href="Collections/">
+              <div class="dir-head"><span class="dir-name">Collections/</span><span class="dir-count">5 项</span></div>
+              <div class="dir-desc">软件检索、Markdown 规范与早期归档页面</div>
+              <div class="dir-foot">进入目录资料 →</div>
+            </a>
+            <div class="dir-quick"><span>直达：</span><a href="Collections/Markdownlint_Rules.md">Markdownlint 规则</a><span>·</span><a href="Collections/DailyDiary20160216.html">学习日记</a></div>
+          </div>
+          <div class="dir-card">
+            <a class="dir-main" href="Kindle/">
+              <div class="dir-head"><span class="dir-name">Kindle/</span><span class="dir-count">2 项</span></div>
+              <div class="dir-desc">Kindle 与 Calibre 使用笔记</div>
+              <div class="dir-foot">进入目录资料 →</div>
+            </a>
+            <div class="dir-quick"><span>直达：</span><a href="Kindle/Kindle%20Resources.md">Kindle Resources</a><span>·</span><a href="Kindle/KindleCompany_Calibre_KindleMate.md">Calibre / KindleMate</a></div>
+          </div>
+        </div>
       </div>
     </div>
   </section>
